@@ -26,26 +26,42 @@
 
 | 화면 | 이미지 파일 | 확인할 수 있는 내용 |
 |---|---|---|
-| 메인 화면 | `docs/images/home.jpg` | 카테고리 탐색, 검색, 새로 올라온 물품 |
-| 물품 목록 | `docs/images/items.jpg` | 카테고리별 물품 카드와 대여료 |
-| 대여 목록 | `docs/images/rentals.jpg` | 대여 신청 상태, 기간·금액, 상태 및 기간 필터 |
-| 리뷰 목록 | `docs/images/reviews.jpg` | 누적 후기 목록과 평점 |
+| 메인 화면 | `docs/images/home.png` | 카테고리 탐색, 검색, 새로 올라온 물품 |
+| 물품 목록 | `docs/images/items.png` | 카테고리별 물품 카드와 대여료 |
+| 대여 신청 | `docs/images/rental-request.png` | 대여 기간, 예상 금액, 신청 내용 입력 |
+| 대여 목록 | `docs/images/rentals.png` | 신청 상태와 기간·금액, 상태 및 기간 필터 |
+| 후기 목록 | `docs/images/reviews.png` | 내가 작성한 후기와 평점 |
 
-### 메인 화면
-
-![동네빌림 메인 화면](docs/images/home.jpg)
-
-### 물품 목록
-
-![동네빌림 물품 목록](docs/images/items.jpg)
-
-### 대여 목록
-
-![동네빌림 대여자 목록](docs/images/rentals.jpg)
-
-### 리뷰 목록
-
-![동네빌림 리뷰 목록](docs/images/reviews.jpg)
+<table>
+  <tbody>
+    <tr>
+      <td colspan="2">
+        <p><strong>메인 화면</strong></p>
+        <img src="docs/images/home.png" alt="동네빌림 메인 화면" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <p><strong>물품 목록</strong></p>
+        <img src="docs/images/items.png" alt="동네빌림 물품 목록" width="100%" />
+      </td>
+      <td width="50%" valign="top">
+        <p><strong>대여 신청</strong></p>
+        <img src="docs/images/rental-request.png" alt="동네빌림 대여 신청" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <p><strong>대여 목록</strong></p>
+        <img src="docs/images/rentals.png" alt="동네빌림 대여 목록" width="100%" />
+      </td>
+      <td width="50%" valign="top">
+        <p><strong>후기 목록</strong></p>
+        <img src="docs/images/reviews.png" alt="내가 작성한 후기 목록" width="100%" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## 🧩 주요 기능 및 담당 구분
 
