@@ -71,8 +71,8 @@
 |---|---|---|
 | 회원 | 가입·로그인·프로필·주소 검색 | 팀장·회원 관리·관리자·주소 |
 | 물품 | 등록·수정·삭제·카테고리 목록·검색 | 팀원·물품 관리 |
-| 대여 | 신청·수정·취소·대여자·소유자 내역·상태·기간 필터·승인·대여 불가·반납 | **[본인 담당](https://github.com/DIDI-422/DONGNE-BILLIM)** |
-| 채팅 | 참여자 권한·상태별 제한·메시지 저장·조회·3초 갱신 | **[본인 담당](https://github.com/DIDI-422/DONGNE-BILLIM)** |
+| 대여 | 신청·수정·취소·대여자·소유자 내역·상태·기간 필터·승인·대여 불가·반납 | **[본인 담당](https://github.com/CBY000724/share-platform/tree/feature/rental)** |
+| 채팅 | 참여자 권한·상태별 제한·메시지 저장·조회·3초 갱신 | **[본인 담당](https://github.com/CBY000724/share-platform/tree/feature/rental)** |
 | 결제 | Toss Payments 결제·서버 승인 확인·결과 반영 | 팀원·리뷰·찜·결제 |
 | 찜 | 찜한 물품 등록·해제·조회 | 팀원·리뷰·찜·결제 |
 | 후기 | 후기 조회·작성·수정·삭제 | 팀원·리뷰·찜·결제 |
@@ -103,7 +103,8 @@
 ## 👤 개인 담당 기능 상세
 
 대여 관리와 거래 채팅의 상세 구현 과정, 설계 이유 및 트러블슈팅은 Notion 문서로 분리해 정리합니다.
-- [동네빌림/share-platform 팀 저장소](https://github.comDIDI-422/DONGNE-BILLIM)
+- [동네빌림/share-platform 팀 저장소/대여 관리 브랜치](https://github.com/CBY000724/share-platform/tree/feature/rental)
+- [동네빌림/대여 관리 개인 저장소](https://github.com/DIDI-422/DONGNE-BILLIM)
 - [담당 영역 Notion](https://app.notion.com/p/DONGNE-BILLIM-43ff2aca4cb1804e8f61cc86753f3082?source=copy_link)
 
 ## 🔗 팀 프로젝트 원본 저장소
