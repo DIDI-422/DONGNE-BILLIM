@@ -103,7 +103,7 @@
 ## 👤 개인 담당 기능 상세
 
 대여 관리와 거래 채팅의 상세 구현 과정, 설계 이유 및 트러블슈팅은 Notion 문서로 분리해 정리합니다.
-- [동네빌림/share-platform 팀 저장소/대여 관리 브랜치](https://github.com/CBY000724/share-platform/tree/feature/rental)
+- [담당 기능(대여 관리·거래 채팅) README](https://github.com/CBY000724/share-platform/blob/feature/rental/README.md)
 - [동네빌림/대여 관리 개인 저장소](https://github.com/DIDI-422/DONGNE-BILLIM)
 - [담당 영역 Notion](https://app.notion.com/p/DONGNE-BILLIM-43ff2aca4cb1804e8f61cc86753f3082?source=copy_link)
 
