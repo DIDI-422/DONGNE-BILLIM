@@ -13,7 +13,7 @@
 | 개발 형태 | 4인 팀 프로젝트 |
 | 기술 | Java, Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Thymeleaf |
 | DB | H2 |
-| 외부 연동 | Toss Payments (결제), Kakao Daum (주소 검색) |
+| 외부 연동 | Toss Payments 테스트 API (결제), Kakao Daum (주소 검색) |
 | 팀 저장소 | [동네빌림 · share-platform](https://github.com/CBY000724/share-platform) |
 | 담당 영역 | [동네빌림 · rental branch](https://github.com/CBY000724/share-platform/blob/feature/rental/README.md) |
 
@@ -64,7 +64,7 @@
 | 물품 | 등록·수정·삭제·카테고리 목록·검색 | 팀원·물품 관리 |
 | 대여 | 신청·수정·취소·대여자·소유자 내역·상태·기간 필터·승인·대여 불가·반납 | **[본인 담당](https://github.com/CBY000724/share-platform/tree/feature/rental)** |
 | 채팅 | 참여자 권한·상태별 제한·메시지 저장·조회·3초 갱신 | **[본인 담당](https://github.com/CBY000724/share-platform/tree/feature/rental)** |
-| 결제 | Toss Payments 결제·서버 승인 확인·결과 반영 | 팀원·리뷰·찜·결제 |
+| 결제 | Toss Payments 테스트 결제·서버 승인 확인·결과 반영 | 팀원·리뷰·찜·결제 |
 | 찜 | 찜한 물품 등록·해제·조회 | 팀원·리뷰·찜·결제 |
 | 후기 | 후기 조회·작성·수정·삭제 | 팀원·리뷰·찜·결제 |
 | 관리자 | 회원 관리 | 팀장·회원 관리·관리자·주소 |
@@ -76,7 +76,7 @@
 | 1. 탐색 | 카테고리와 목록에서 물품 선택 |
 | 2. 신청 | 대여 기간과 신청 내용 입력 |
 | 3. 검토 | 소유자가 승인하거나 대여 불가 처리 |
-| 4. 거래 | Toss Payments 결제, 대여자와 소유자가 채팅으로 일정 조율 |
+| 4. 거래 | Toss Payments 테스트 결제, 대여자와 소유자가 채팅으로 일정 조율 |
 | 5. 반납·후기 | 반납 처리 후 완료된 대여에 후기 작성 |
 
 ## 🛠️ 기술 구성
@@ -88,7 +88,7 @@
 | View | Thymeleaf |
 | Frontend | JavaScript, CSS |
 | Database | H2 |
-| 결제 API | Toss Payments |
+| 결제 API | Toss Payments 테스트 API |
 | 주소 검색 API | Kakao Daum 우편번호 서비스 |
 
 ## 👤 개인 담당 기능 상세
