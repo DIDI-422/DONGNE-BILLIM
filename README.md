@@ -103,9 +103,11 @@
 ## 👤 개인 담당 기능 상세
 
 대여 관리와 거래 채팅의 상세 구현 과정, 설계 이유 및 트러블슈팅은 Notion 문서로 분리해 정리합니다.
+- [동네빌림/share-platform 팀 저장소](https://github.comDIDI-422/DONGNE-BILLIM)
+- [담당 영역 Notion](https://app.notion.com/p/DONGNE-BILLIM-43ff2aca4cb1804e8f61cc86753f3082?source=copy_link)
 
 ## 🔗 팀 프로젝트 원본 저장소
 
 이 저장소는 동네빌림 서비스를 소개하는 포트폴리오 저장소입니다. 팀 공동 작업 원본 코드는 아래 저장소에서 확인할 수 있습니다.
 
-- [CBY000724/share-platform 팀 저장소](https://github.com/CBY000724/share-platform)
+- [동네빌림/share-platform 팀 저장소](https://github.com/CBY000724/share-platform)
