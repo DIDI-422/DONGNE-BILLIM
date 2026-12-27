@@ -15,6 +15,7 @@
 | DB | H2 |
 | 외부 연동 | Toss Payments (결제), Kakao Daum (주소 검색) |
 | 팀 저장소 | [동네빌림 · share-platform](https://github.com/CBY000724/share-platform) |
+| 담당 영역 | [동네빌림 · rental branch](https://github.com/CBY000724/share-platform/blob/feature/rental/README.md) |
 
 ## 🧭 서비스 소개
 
