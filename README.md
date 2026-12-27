@@ -14,7 +14,7 @@
 | 기술 | Java, Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Thymeleaf |
 | DB | H2 |
 | 외부 연동 | Toss Payments (결제), Kakao Daum (주소 검색) |
-| 팀 저장소 | [share-platform · develop](https://github.com/CBY000724/share-platform/tree/develop) |
+| 팀 저장소 | [동네빌림 · share-platform](https://github.com/CBY000724/share-platform) |
 
 ## 🧭 서비스 소개
 
@@ -108,4 +108,4 @@
 
 이 저장소는 동네빌림 서비스를 소개하는 포트폴리오 저장소입니다. 팀 공동 작업 원본 코드는 아래 저장소에서 확인할 수 있습니다.
 
-- [CBY000724/share-platform · develop 브랜치](https://github.com/CBY000724/share-platform/tree/develop)
+- [CBY000724/share-platform 저장소](https://github.com/CBY000724/share-platform)
